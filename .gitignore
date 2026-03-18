@@ -1,4 +1,7 @@
 .DS_Store
+Thumbs.db
+
+data/*.json
 
 application/cache/*
 !application/cache/index.html
