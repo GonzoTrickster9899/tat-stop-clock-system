@@ -1,0 +1,122 @@
+[
+    {
+        "id": "sc-001",
+        "case_id": "case-002",
+        "start_time": "2026-03-01 10:00:00",
+        "end_time": "2026-03-05 14:00:00",
+        "reason": "Awaiting submission of supporting documents from applicant.",
+        "status_on_pause": "Awaiting Documents",
+        "status_on_resume": "In Progress",
+        "is_active": false,
+        "created_at": "2026-03-01 10:00:00",
+        "updated_at": "2026-03-05 14:00:00"
+    },
+    {
+        "id": "sc-002",
+        "case_id": "case-002",
+        "start_time": "2026-03-12 11:00:00",
+        "end_time": null,
+        "reason": "Additional documents requested from client.",
+        "status_on_pause": "Awaiting Documents",
+        "status_on_resume": null,
+        "is_active": true,
+        "created_at": "2026-03-12 11:00:00",
+        "updated_at": "2026-03-12 11:00:00"
+    },
+    {
+        "id": "sc-003",
+        "case_id": "case-003",
+        "start_time": "2026-02-15 09:00:00",
+        "end_time": "2026-02-25 16:00:00",
+        "reason": "Coordinating with Bureau of Customs for verification.",
+        "status_on_pause": "Coordinating with External Unit",
+        "status_on_resume": "In Progress",
+        "is_active": false,
+        "created_at": "2026-02-15 09:00:00",
+        "updated_at": "2026-02-25 16:00:00"
+    },
+    {
+        "id": "sc-004",
+        "case_id": "case-003",
+        "start_time": "2026-03-05 16:00:00",
+        "end_time": null,
+        "reason": "Awaiting response from external regulatory body.",
+        "status_on_pause": "Coordinating with External Unit",
+        "status_on_resume": null,
+        "is_active": true,
+        "created_at": "2026-03-05 16:00:00",
+        "updated_at": "2026-03-05 16:00:00"
+    },
+    {
+        "id": "sc-005",
+        "case_id": "case-004",
+        "start_time": "2026-01-20 10:00:00",
+        "end_time": "2026-01-28 15:00:00",
+        "reason": "Client requested hold for internal review.",
+        "status_on_pause": "On Hold - Client Request",
+        "status_on_resume": "In Progress",
+        "is_active": false,
+        "created_at": "2026-01-20 10:00:00",
+        "updated_at": "2026-01-28 15:00:00"
+    },
+    {
+        "case_id": "20260318-0c7b977c",
+        "start_time": "2026-03-18 09:20:29",
+        "end_time": "2026-03-18 09:20:39",
+        "reason": "",
+        "status_on_pause": "On Hold - Client Request",
+        "status_on_resume": "In Progress",
+        "is_active": false,
+        "id": "20260318-1fdf46a0",
+        "created_at": "2026-03-18 09:20:29",
+        "updated_at": "2026-03-18 09:20:39"
+    },
+    {
+        "case_id": "20260318-0c7b977c",
+        "start_time": "2026-03-18 09:20:57",
+        "end_time": "2026-03-18 09:21:03",
+        "reason": "",
+        "status_on_pause": "On Hold - Client Request",
+        "status_on_resume": "Resolved",
+        "is_active": false,
+        "id": "20260318-aab79d89",
+        "created_at": "2026-03-18 09:20:57",
+        "updated_at": "2026-03-18 09:21:03"
+    },
+    {
+        "case_id": "20260318-0c7b977c",
+        "start_time": "2026-03-18 09:25:38",
+        "end_time": null,
+        "reason": "",
+        "status_on_pause": "Coordinating with External Unit",
+        "status_on_resume": null,
+        "is_active": true,
+        "id": "20260318-c246d8fa",
+        "created_at": "2026-03-18 09:25:38",
+        "updated_at": "2026-03-18 09:25:38"
+    },
+    {
+        "case_id": "20260318-7e378e92",
+        "start_time": "2026-03-18 15:44:42",
+        "end_time": "2026-03-18 15:44:57",
+        "reason": "test",
+        "status_on_pause": "On Hold - Client Request",
+        "status_on_resume": "In Progress",
+        "is_active": false,
+        "id": "20260318-2f15041f",
+        "created_at": "2026-03-18 15:44:42",
+        "updated_at": "2026-03-18 15:44:57"
+    },
+    {
+        "case_id": "20260318-7e378e92",
+        "start_time": "2026-03-18 15:45:11",
+        "end_time": "2026-03-18 15:45:25",
+        "reason": "",
+        "status_on_pause": "Awaiting Documents",
+        "status_on_resume": "Under Review",
+        "is_active": false,
+        "id": "20260318-df8c9c28",
+        "created_at": "2026-03-18 15:45:11",
+        "updated_at": "2026-03-18 15:45:25"
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "id": "case-001",
+        "case_number": "TAT-2026-0001",
+        "title": "Compliance Review - ABC Corporation",
+        "description": "Annual compliance review filing for ABC Corporation.",
+        "status_id": "status-003",
+        "current_status": "In Progress",
+        "status_type": "active",
+        "priority": "high",
+        "assigned_to": "Juan Dela Cruz",
+        "filed_date": "2026-02-15 09:00:00",
+        "created_at": "2026-02-15 09:00:00",
+        "updated_at": "2026-03-10 14:30:00"
+    },
+    {
+        "id": "case-002",
+        "case_number": "TAT-2026-0002",
+        "title": "License Application - XYZ Trading",
+        "description": "New license application processing for XYZ Trading.",
+        "status_id": "status-004",
+        "current_status": "Awaiting Documents",
+        "status_type": "stop_clock",
+        "priority": "medium",
+        "assigned_to": "Maria Santos",
+        "filed_date": "2026-02-20 10:30:00",
+        "created_at": "2026-02-20 10:30:00",
+        "updated_at": "2026-03-12 11:00:00"
+    },
+    {
+        "id": "case-003",
+        "case_number": "TAT-2026-0003",
+        "title": "Permit Renewal - DEF Industries",
+        "description": "Processing permit renewal for DEF Industries.",
+        "status_id": "status-005",
+        "current_status": "Coordinating with External Unit",
+        "status_type": "stop_clock",
+        "priority": "high",
+        "assigned_to": "Pedro Reyes",
+        "filed_date": "2026-01-10 08:00:00",
+        "created_at": "2026-01-10 08:00:00",
+        "updated_at": "2026-03-05 16:00:00"
+    },
+    {
+        "id": "case-004",
+        "case_number": "TAT-2026-0004",
+        "title": "Regulatory Filing - GHI Corp",
+        "description": "Quarterly regulatory filing for GHI Corp.",
+        "status_id": "status-007",
+        "current_status": "Resolved",
+        "status_type": "closed",
+        "priority": "low",
+        "assigned_to": "Ana Gonzales",
+        "filed_date": "2026-01-05 14:00:00",
+        "created_at": "2026-01-05 14:00:00",
+        "updated_at": "2026-02-28 09:00:00"
+    },
+    {
+        "id": "case-005",
+        "case_number": "TAT-2026-0005",
+        "title": "Investigation - JKL Enterprises",
+        "description": "Investigation case for JKL Enterprises regarding compliance.",
+        "status_id": "status-002",
+        "current_status": "Under Review",
+        "status_type": "active",
+        "priority": "high",
+        "assigned_to": "Juan Dela Cruz",
+        "filed_date": "2026-03-01 11:00:00",
+        "created_at": "2026-03-01 11:00:00",
+        "updated_at": "2026-03-15 10:00:00"
+    }
+]
